@@ -37,7 +37,7 @@ There are no other text engine tools I could find for HaxeFlixel. So I made one.
 
 Honestly, I thought it would be easier than porting an existing one like Ink... I'm not so sure about that now, but I'm in too deep to give up.
 
-## Source code?
+### Source code?
 
 I'd be more inclined to release Sap as its own package separated from Aspen. Since it's not a priority to open-source a distinct portion of an ever-evolving game I'm making, I just... haven't gotten around to it yet.
 
