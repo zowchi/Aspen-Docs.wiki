@@ -42,3 +42,9 @@ Honestly, I thought it would be easier than porting an existing one like Ink... 
 I'd be more inclined to release Sap as its own package separated from Aspen. Since it's not a priority to open-source a distinct portion of an ever-evolving game I'm making, I just... haven't gotten around to it yet.
 
 (Plus I'd prefer to clean up my garbage code first, bear with me please)
+
+### New features?
+
+You probably know me, just message me.
+
+If not, then... I would tentatively say no, I'll be adding things but only what I might want to use for Aspen. This isn't set in stone though.
